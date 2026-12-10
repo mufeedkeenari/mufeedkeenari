@@ -16,4 +16,8 @@ One gold nanoparticle sat just outside the center crop I was using to check a U-
 
 Pick 10% of a printed part to inspect, then reveal the X-ray CT. On the NIST overhang, the printer-sensor model found 23 of 55 measurable patches above the excess-material threshold. Checking where earlier prints had excess material found just as many. [Try the planner](https://mufeedkeenari.github.io/metal-print-inspection/) · [Code and measurements](https://github.com/mufeedkeenari/metal-print-inspection)
 
+---
+
+I also contributed to private repositories on 33 days in October and November 2026. [October activity](https://github.com/mufeedkeenari?tab=overview&from=2026-10-01&to=2026-10-31#js-contribution-activity) · [November activity](https://github.com/mufeedkeenari?tab=overview&from=2026-11-01&to=2026-11-30#js-contribution-activity)
+
 [LinkedIn](https://www.linkedin.com/in/mufeed-keenari/)
